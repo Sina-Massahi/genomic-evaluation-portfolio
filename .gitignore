@@ -1,0 +1,25 @@
+# ---- R artifacts ----
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ---- Generated plots ----
+03-plots/*
+!03-plots/.gitkeep
+
+# ---- Teacher-provided data (do not publish) ----
+01-simulation/outputs/teacher/
+
+# ---- Large data presets ----
+01-simulation/outputs/simulated/medium/
+01-simulation/outputs/simulated/large/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
